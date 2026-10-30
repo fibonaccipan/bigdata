@@ -15,33 +15,33 @@
     <spark.artifactId.version>2.12</spark.artifactId.version>
   </properties>
 
-  <repositories>
-    <repository>
-      <id>aliyun-maven</id>
-      <name>aliyun Maven2 Repository</name>
-      <url>http://maven.aliyun.com/nexus/content/groups/public/</url>
-      <releases>
-        <enabled>true</enabled>
-      </releases>
-      <snapshots>
-        <enabled>false</enabled>
-      </snapshots>
-    </repository>
-  </repositories>
+<!--  <repositories>-->
+<!--    <repository>-->
+<!--      <id>aliyun-maven</id>-->
+<!--      <name>aliyun Maven2 Repository</name>-->
+<!--      <url>http://maven.aliyun.com/nexus/content/groups/public/</url>-->
+<!--      <releases>-->
+<!--        <enabled>true</enabled>-->
+<!--      </releases>-->
+<!--      <snapshots>-->
+<!--        <enabled>false</enabled>-->
+<!--      </snapshots>-->
+<!--    </repository>-->
+<!--  </repositories>-->
 
-  <pluginRepositories>
-    <pluginRepository>
-      <id>scala-tools.org</id>
-      <name>Scala-Tools Maven2 Repository</name>
-      <url>http://maven.aliyun.com/nexus/content/groups/public/</url>
-      <releases>
-        <enabled>true</enabled>
-      </releases>
-      <snapshots>
-        <enabled>true</enabled>
-      </snapshots>
-    </pluginRepository>
-  </pluginRepositories>
+<!--  <pluginRepositories>-->
+<!--    <pluginRepository>-->
+<!--      <id>scala-tools.org</id>-->
+<!--      <name>Scala-Tools Maven2 Repository</name>-->
+<!--      <url>http://maven.aliyun.com/nexus/content/groups/public/</url>-->
+<!--      <releases>-->
+<!--        <enabled>true</enabled>-->
+<!--      </releases>-->
+<!--      <snapshots>-->
+<!--        <enabled>true</enabled>-->
+<!--      </snapshots>-->
+<!--    </pluginRepository>-->
+<!--  </pluginRepositories>-->
 
   <dependencies>
     <dependency>
@@ -82,8 +82,24 @@
         </exclusion>
       </exclusions>
     </dependency>
+      <!-- 核心库：负责二维码的编码与解码 -->
+      <dependency>
+          <groupId>com.google.zxing</groupId>
+          <artifactId>core</artifactId>
+          <version>3.5.3</version>
+      </dependency>
 
-
+      <!-- JavaSE 扩展库：提供 MatrixToImageWriter 等图像输出工具 -->
+      <dependency>
+          <groupId>com.google.zxing</groupId>
+          <artifactId>javase</artifactId>
+          <version>3.5.3</version>
+      </dependency>
+      <dependency>
+          <groupId>org.openpnp</groupId>
+          <artifactId>opencv</artifactId>
+          <version>4.9.0-0</version>
+      </dependency>
     <dependency>
       <groupId>org.apache.flink</groupId>
       <artifactId>flink-clients_2.12</artifactId>

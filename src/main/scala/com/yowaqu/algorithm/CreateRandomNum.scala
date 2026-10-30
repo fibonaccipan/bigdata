@@ -14,6 +14,7 @@ object CreateRandomNum {
     def main(args: Array[String]): Unit = {
         val location:String = this.getClass.getResource("").getPath.replace(".","/")
 //            this.getClass.getPackage.getName.toString.replace(".","/")
+      println(location)
         val writer = new FileWriter(s"${location}/Random6b.txt")
         for(i<-1 to 10 * 10000)
             writer.write(Random.nextLong().toString+"\n")
