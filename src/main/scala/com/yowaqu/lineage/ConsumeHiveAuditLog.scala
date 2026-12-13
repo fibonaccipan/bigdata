@@ -1,7 +1,7 @@
-package com.yowaqu.linage
+package com.yowaqu.lineage
 
-import com.yowaqu.linage.conts.ColumnOperatorLineageParseConstant
-import com.yowaqu.linage.entity.stream.KafkaStreamingMonitor
+import com.yowaqu.lineage.conts.ColumnOperatorLineageParseConstant
+import com.yowaqu.lineage.entity.stream.KafkaStreamingMonitor
 
 import org.apache.spark.rdd.RDD
 import org.apache.kafka.clients.consumer.ConsumerRecord

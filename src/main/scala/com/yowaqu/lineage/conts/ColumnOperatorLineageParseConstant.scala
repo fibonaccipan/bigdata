@@ -1,4 +1,4 @@
-package com.yowaqu.linage.conts
+package com.yowaqu.lineage.conts
 
 object ColumnOperatorLineageParseConstant {
 

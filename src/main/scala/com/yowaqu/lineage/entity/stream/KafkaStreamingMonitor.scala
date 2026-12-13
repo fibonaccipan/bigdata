@@ -1,4 +1,4 @@
-package com.yowaqu.linage.entity.stream
+package com.yowaqu.lineage.entity.stream
 
 object KafkaStreamingMonitor {
 val sss = "sss"
